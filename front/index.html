@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Painel</title>
+  <link rel="icon" href="marca.svg">
+  <link rel="stylesheet" href="estilo.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <p id="faixa" class="faixa" hidden>Dados de exemplo: tudo aqui é inventado e volta ao começo quando você recarrega a página.</p>
+  <header id="topo" class="topo" hidden>
+    <a class="marca" href="#/inicio"><img src="marca.svg" alt="" width="36" height="36">Painel</a>
+    <nav aria-label="Telas">
+      <a href="#/inicio">Início</a>
+      <a href="#/transcricoes">Transcrições</a>
+      <a href="#/reels">Reels</a>
+      <a href="#/ideias">Ideias</a>
+    </nav>
+    <p id="pc" class="pc"></p>
+    <button id="sair" class="leve" type="button">Sair</button>
+  </header>
+  <main id="tela" tabindex="-1"></main>
+  <p id="recado" class="recado" role="status"></p>
+  <noscript>Este painel precisa do JavaScript ligado no navegador.</noscript>
+</body>
+</html>

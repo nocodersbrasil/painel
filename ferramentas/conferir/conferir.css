@@ -1,0 +1,6 @@
+/* Peça: TESTES. A página que confere as trancas do banco. */
+h1, #tela > p { margin-bottom: 12px; }
+table { width: 100%; margin-top: 24px; border-collapse: collapse; font-size: 16px; }
+th, td { padding: 10px 12px; border-bottom: 1px solid var(--borda); text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+tr.falhou td { background: var(--erro); color: var(--erro-texto); }
+.resumo { margin-top: 24px; font-size: 20px; font-weight: 700; }

@@ -1,0 +1,30 @@
+# A ligacao com o Supabase de cada aluno
+/ligacao.txt
+
+# O login guardado e as anotacoes do programa do PC
+/pc/guardado/
+
+# A pasta que vai para a internet, montada na hora
+/publicar/
+
+# Caminhos deste computador
+transcritor.txt
+mini-fabrica.txt
+
+# Chaves e gerados
+*.env
+.venv/
+__pycache__/
+*.pyc
+temporarios/
+*.db
+*.db-*
+
+# Audios e videos do aluno nunca entram. So os de exemplo.
+*.mp3
+*.wav
+*.m4a
+*.mov
+*.webm
+*.mp4
+!/front/exemplo/*.mp4
